@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura | Premium Image Gallery</title>
+    <meta name="description"
+        content="A premium, responsive image gallery with category filters and interactive lightbox.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Outfit:wght@300;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <h1 class="logo">AURA<span>.</span></h1>
+            <p class="subtitle">Curated visual experiences</p>
+
+            <nav class="filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="nature">Nature</button>
+                <button class="filter-btn" data-filter="architecture">Architecture</button>
+                <button class="filter-btn" data-filter="tech">Technology</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="gallery-grid" id="gallery-grid">
+            <div class="gallery-item" data-category="nature">
+                <div class="image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&q=80&w=800"
+                        alt="Mountain Landscape" loading="lazy">
+                    <div class="overlay">
+                        <span class="category">Nature</span>
+                        <h3>Alpine Peaks</h3>
+                        <i class="fa-solid fa-expand"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="architecture">
+                <div class="image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=800"
+                        alt="Modern Skyscraper" loading="lazy">
+                    <div class="overlay">
+                        <span class="category">Architecture</span>
+                        <h3>Steel & Glass</h3>
+                        <i class="fa-solid fa-expand"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="tech">
+                <div class="image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
+                        alt="Processor" loading="lazy">
+                    <div class="overlay">
+                        <span class="category">Technology</span>
+                        <h3>Neural Core</h3>
+                        <i class="fa-solid fa-expand"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="nature">
+                <div class="image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&q=80&w=800"
+                        alt="Forest Path" loading="lazy">
+                    <div class="overlay">
+                        <span class="category">Nature</span>
+                        <h3>Verdant Path</h3>
+                        <i class="fa-solid fa-expand"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="architecture">
+                <div class="image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&q=80&w=800"
+                        alt="Spiral Stairs" loading="lazy">
+                    <div class="overlay">
+                        <span class="category">Architecture</span>
+                        <h3>Infinity Spiral</h3>
+                        <i class="fa-solid fa-expand"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="tech">
+                <div class="image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&q=80&w=800"
+                        alt="Robot Hand" loading="lazy">
+                    <div class="overlay">
+                        <span class="category">Technology</span>
+                        <h3>Synth Touch</h3>
+                        <i class="fa-solid fa-expand"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="nature">
+                <div class="image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&q=80&w=800"
+                        alt="Lake Sunset" loading="lazy">
+                    <div class="overlay">
+                        <span class="category">Nature</span>
+                        <h3>Golden Horizon</h3>
+                        <i class="fa-solid fa-expand"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="architecture">
+                <div class="image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=800"
+                        alt="Minimalist Building" loading="lazy">
+                    <div class="overlay">
+                        <span class="category">Architecture</span>
+                        <h3>Monolithic Pure</h3>
+                        <i class="fa-solid fa-expand"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="tech">
+                <div class="image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=800"
+                        alt="Abstract Code" loading="lazy">
+                    <div class="overlay">
+                        <span class="category">Technology</span>
+                        <h3>Cyber Stream</h3>
+                        <i class="fa-solid fa-expand"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div class="lightbox" id="lightbox">
+        <button class="close-btn"><i class="fa-solid fa-xmark"></i></button>
+        <button class="nav-btn prev-btn"><i class="fa-solid fa-chevron-left"></i></button>
+        <div class="lightbox-content">
+            <img src="" alt="Zoomed view" id="lightbox-img">
+            <div class="lightbox-caption">
+                <h3 id="caption-title"></h3>
+                <p id="caption-category"></p>
+            </div>
+        </div>
+        <button class="nav-btn next-btn"><i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 AURA Studio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
